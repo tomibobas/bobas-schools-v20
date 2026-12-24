@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light" />
+    <title>Bobas International Group of Schools, Ikere-Ekiti, Nigeria</title>
+    <meta
+      name="description"
+      content="Bobas International Group of Schools, Ikere-Ekiti, Ekiti State, Nigeria. Est. 1992. Rooted in faith, growing in wisdom, led with love."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- All styles live in css/style.css -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="home">
+    <!-- ============================================================
+     NAVIGATION BAR (same on every page)
+     Logo, page links, dropdown menus, search magnifying glass
+     and the yellow Give button.
+     ============================================================ -->
+    <header class="site-header">
+      <div class="wrap bar">
+        <a class="brand" href="index.html" data-nav="home">
+          <img src="pictures/logo.png" alt="Bobas High School crest" />
+          <span><b>Bobas Schools</b><span>Ikere-Ekiti, Nigeria</span></span>
+        </a>
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+        <nav class="main-nav" id="main-nav" aria-label="Main">
+          <a href="index.html" data-nav="home" class="active">Home</a>
+          <div class="nav-drop">
+            <a href="about.html" data-nav="about" class="drop-link">About</a
+            ><button
+              type="button"
+              class="drop-btn"
+              aria-label="Open About menu"
+              aria-expanded="false"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="drop-menu">
+              <a href="about.html?tab=history" data-nav="about" data-go-tab="history">Our History</a>
+              <a href="about.html?tab=mission" data-nav="about" data-go-tab="mission">Mission &amp; Vision</a>
+              <a href="about.html?tab=prayer" data-nav="about" data-go-tab="prayer">Prayer &amp; Anthem</a>
+              <a href="about.html?tab=management" data-nav="about" data-go-tab="management">Management</a>
+              <a href="about.html?tab=achievements" data-nav="about" data-go-tab="achievements">Achievements</a>
+              <a href="gallery.html" data-nav="gallery">Gallery</a>
+            </div>
+          </div>
+          <div class="nav-drop">
+            <a href="academics.html" data-nav="academics" class="drop-link">Academics</a
+            ><button
+              type="button"
+              class="drop-btn"
+              aria-label="Open Academics menu"
+              aria-expanded="false"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="drop-menu">
+              <a href="academics.html#academics-levels" data-nav="academics" data-go-to="#academics-levels">Every stage</a>
+              <a href="academics.html#school-life" data-nav="academics" data-go-to="#school-life">More Than the Classroom</a>
+              <a href="academics.html#academics-record" data-nav="academics" data-go-to="#academics-record">Our Record</a>
+            </div>
+          </div>
+          <a href="portals.html" data-nav="portals">Portals</a>
+          <div class="nav-drop">
+            <a href="admissions.html" data-nav="admissions" class="drop-link">Admissions</a
+            ><button
+              type="button"
+              class="drop-btn"
+              aria-label="Open Admissions menu"
+              aria-expanded="false"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="drop-menu">
+              <a href="admissions.html#admissions-steps" data-nav="admissions" data-go-to="#admissions-steps">How to Apply</a>
+              <a href="admissions.html#admissions-screening" data-nav="admissions" data-go-to="#admissions-screening">Requirements</a>
+              <a href="admissions.html#admissions-fees" data-nav="admissions" data-go-to="#admissions-fees">Fees</a>
+            </div>
+          </div>
+          <a href="contact.html" data-nav="contact">Contact</a>
+          <div class="site-search">
+            <button
+              type="button"
+              class="search-toggle"
+              id="search-toggle"
+              aria-label="Search Bobas Schools"
+              aria-expanded="false"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <circle cx="11" cy="11" r="7" />
+                <path d="m20 20-3.8-3.8" />
+              </svg>
+            </button>
+            <div class="search-field" id="search-field" hidden>
+              <input
+                id="site-search-input"
+                type="search"
+                placeholder="Search Bobas"
+                aria-label="Search Bobas Schools"
+                autocomplete="off"
+                role="combobox"
+                aria-expanded="false"
+                aria-controls="search-results"
+              />
+              <div class="search-results" id="search-results" role="listbox" hidden></div>
+            </div>
+          </div>
+          <a href="give.html" data-nav="give" class="give-btn">Give</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ============================================================
+     HOME PAGE
+     Hero, school story, founders, explore cards,
+     Admissions Open and the six needs.
+     ============================================================ -->
+    <div class="view approved-view" id="view-home">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="place"><span class="est">Est. 1992</span> Ikere-Ekiti · Ekiti State, Nigeria</p>
+          <!-- ============================================================
+           EDIT HERE: HOMEPAGE HERO WORDING
+           This is the first wording visitors see. To change it, just
+           replace the text in the headline, the supporting line, or
+           the two buttons below. Keep the tags around the text as
+           they are. The word inside <em>...</em> shows in yellow.
+           "Explore our school" opens the About page and "Donate"
+           opens the Give page.
+           ============================================================ -->
+          <h1>Bridge the <em>gap.</em></h1>
+          <p class="lede">
+            Bobas International Group of Schools in Ikere-Ekiti, Nigeria. A school built on the rock
+            of Jesus Christ, raising students who are ready for the world. Look around, meet our
+            school, and if you want to play a part, stand with us.
+          </p>
+          <div class="hero-ctas">
+            <button class="btn btn-yellow" type="button" data-nav="about">
+              Explore our school
+            </button>
+            <button class="btn btn-ghost" type="button" data-nav="give">Donate</button>
+          </div>
+        </div>
+        <figure class="hero-photo" aria-label="Photos of Bobas students">
+          <img
+            class="hero-slide is-active"
+            src="pictures/bbs5.jpg"
+            alt="Three Bobas pupils in light blue uniforms reading a Nigerian English textbook together in Ikere-Ekiti" style="object-position: center 32%"
+          />
+          <img
+            class="hero-slide"
+            src="pictures/bbs21.jpg"
+            alt="Young Bobas pupils in light blue uniforms walking across the school grounds"
+            aria-hidden="true"
+          />
+          <img
+            class="hero-slide"
+            src="pictures/bbs7.jpeg"
+            alt="Bobas students in white coats working in the science laboratory"
+            aria-hidden="true"
+          />
+          <img
+            class="hero-slide"
+            src="pictures/bbs4.jpg"
+            alt="Bobas students in navy uniforms with light blue stripes standing together outside a yellow classroom block"
+            aria-hidden="true"
+          />
+          <img
+            class="hero-slide"
+            src="pictures/bbs2.jpg"
+            alt="Students in navy blazers and straw hats in front of the Bobas High School sign"
+            aria-hidden="true"
+          />
+          <img
+            class="hero-slide"
+            src="pictures/bbs11.jpg"
+            alt="Young Bobas pupils in light blue uniforms smiling together at school"
+            aria-hidden="true"
+          />
+          <img
+            class="hero-slide"
+            src="pictures/bbs8.jpeg"
+            alt="Students playing on the school sports court, with the hills of Ikere-Ekiti behind"
+            aria-hidden="true"
+          />
+          <img
+            class="hero-slide"
+            src="pictures/bbs3.jpg"
+            alt="Bobas students in navy blazers, ties and straw hats in front of a school board"
+            aria-hidden="true"
+          />
+          <img
+            class="hero-slide"
+            src="pictures/bbs25.jpg"
+            alt="Two football teams in green and dark kits lining up and shaking hands on the school field"
+            aria-hidden="true"
+          />
+          <img
+            class="hero-slide"
+            src="pictures/bbs14.jpg"
+            alt="Bobas students seated together in the school hall"
+            aria-hidden="true"
+          />
+          <img
+            class="hero-slide"
+            src="pictures/bbs20.jpg"
+            alt="Bobas students working at desks in a classroom"
+            aria-hidden="true"
+          />
+          <img
+            class="hero-slide"
+            src="pictures/bbs9.jpeg"
+            alt="Four Bobas students in blazers and straw hats smiling in front of a school board"
+            aria-hidden="true"
+          />
+          <img
+            class="hero-slide"
+            src="pictures/bbs22.jpg"
+            alt="Bobas pupils in light blue uniforms at the EKTV studio"
+            aria-hidden="true"
+          />
+          <img
+            class="hero-slide"
+            src="pictures/bbs27.jpg"
+            alt="Bobas pupils in white school shirts and red trousers standing on the school field"
+            aria-hidden="true"
+          />
+          <img
+            class="hero-slide"
+            src="pictures/bbs6.jpg"
+            alt="Bobas students in navy blazers standing in front of the school boards"
+            aria-hidden="true"
+          />
+          <button type="button" class="hero-arrow hero-prev" aria-label="Previous photo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7" /></svg>
+          </button>
+          <button type="button" class="hero-arrow hero-next" aria-label="Next photo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>
+          </button>
+        </figure>
+      </div>
+      <div class="stripe" aria-hidden="true"></div>
+
+      <section class="story pad">
+        <div class="wrap story-grid">
+          <img
+            class="main"
+            src="pictures/bbs21.jpg"
+            alt="Young Bobas pupils in light-blue uniforms walking across the school grounds"
+          />
+          <div>
+            <blockquote>A school <em>“built on the rock of Jesus Christ.”</em></blockquote>
+            <p class="line">
+              Rooted in faith, growing in wisdom, led with love, from a child's first days in
+              nursery all the way through high school, here in Ikere-Ekiti.
+            </p>
+            <div class="levels">
+              <span>Nursery</span><span>Primary</span><span>High School</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="watermark pad founders">
+        <div class="wrap founders-grid">
+          <img
+            src="pictures/bbs0.jpg"
+            alt="Prof. M.O. Olofinboba and Chief (Mrs.) Jolaade Olofinboba, proprietors of Bobas Schools, in traditional dress"
+          />
+          <div>
+            <!-- EDIT HERE: FOUNDING YEAR 1992
+                 Bobas was established in 1992. -->
+            <p class="since">1992</p>
+            <h2>Thirty four years of Ikere-Ekiti children, growing up here.</h2>
+            <p>
+              Bobas International Group of Schools was established in 1992. Its proprietors are
+              Prof. M.O. Olofinboba and Chief (Mrs.) Jolaade Olofinboba. Generations of Ikere-Ekiti
+              children have grown up in these blue uniforms since. Your gift helps the next ones do
+              the same.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="existing pad">
+        <div class="wrap">
+          <h2 class="big">Already part of Bobas?</h2>
+          <div class="link-cards">
+            <a href="https://bobasschools.com/resultchecker/" target="_blank" rel="noopener">
+              <h3>Check Results <span class="arr" aria-hidden="true">→</span></h3>
+              <p>Look up term results with the admission number and pin from the school office.</p>
+              <p class="where">Open Results Checker</p>
+            </a>
+            <a href="https://cbt.bobasschools.com/" target="_blank" rel="noopener">
+              <h3>CBT Tests <span class="arr" aria-hidden="true">→</span></h3>
+              <p>Computer based tests for Bobas students, starting this coming term.</p>
+              <p class="where">Open CBT Tests</p>
+            </a>
+            <div class="soon-card elibrary-card">
+              <h3>eLibrary</h3>
+              <p>Books and reading resources for Bobas students, coming soon.</p>
+              <p class="where">Coming soon</p>
+            </div>
+            <a href="academics.html" data-nav="academics">
+              <h3>Academics <span class="arr" aria-hidden="true">→</span></h3>
+              <p>Our levels, subjects and school life.</p>
+              <p class="where">Open Academics</p>
+            </a>
+            <a href="portals.html" data-nav="portals">
+              <h3>Portals <span class="arr" aria-hidden="true">→</span></h3>
+              <p>School, staff, student, parent and alumni portals.</p>
+              <p class="where">Open Portals</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="watermark admissions-home pad" id="admissions-home">
+        <div class="wrap admissions-grid">
+          <img
+            src="pictures/bbs11.jpg"
+            alt="Young Bobas pupils in light blue uniforms smiling together at school"
+          />
+          <div>
+            <h2 class="big">Admissions are open.</h2>
+            <p class="sub">
+              Admission is open for nursery, primary and high school. Contact the school office and we
+              will guide you through every step.
+            </p>
+            <button class="btn btn-yellow" type="button" data-nav="admissions">
+              Apply now &#8594;
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Colour section (pale yellow), so the homepage alternates
+           logo watermark, colour, logo watermark, colour. -->
+      <section class="needs-home pad" id="needs">
+        <div class="wrap">
+          <div class="needs-head">
+            <h2 class="big">Where a gift goes</h2>
+            <!-- EDIT HERE: fundraiser deadline. Change the date here and on give.html. -->
+            <p class="deadline">Deadline: <strong>03-15</strong></p>
+          </div>
+          <!-- EDIT HERE: the six need cards are built by js/main.js from the
+           ITEMS list (search that file for "EDIT HERE: THE SIX NEEDS").
+           Change names, words, colours, photos and $0 amounts there. -->
+          <div class="needs" id="need-cards"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============================================================
+     FOOTER (same on every page)
+     Explore links, contact details, WhatsApp and
+     Facebook / Instagram links, copyright line.
+     ============================================================ -->
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <img class="crest" src="pictures/logo.png" alt="Bobas crest" />
+            <h4>Bobas International Group of Schools</h4>
+            <p>
+              Rooted in faith, growing in wisdom, led with love.<br />
+              Ikere-Ekiti, Ekiti State, Nigeria · Est. 1992
+            </p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <a href="about.html" data-nav="about">About Us</a>
+            <a href="academics.html" data-nav="academics">Academics</a>
+            <a href="portals.html" data-nav="portals">Portals</a>
+            <a href="admissions.html" data-nav="admissions">Admissions</a>
+            <a href="give.html" data-nav="give">Give</a>
+          </div>
+          <div>
+            <h4>Contact</h4>
+            <p>
+              Bobas High School, Prof. Olofinboba Road,<br />
+              P.O. Box 110, Ikere-Ekiti, Nigeria
+            </p>
+            <a href="mailto:info@bobasinternational.edu">info@bobasinternational.edu</a>
+            <!-- EDIT HERE: SOCIAL LINKS (WhatsApp, Facebook, Instagram).
+             WhatsApp: the old number no longer exists, so the green
+             WhatsApp button below is a placeholder for now. When the
+             school supplies a current number, replace its href="#"
+             with the WhatsApp link, which is https://wa[dot]me/
+             followed by the number in international format with no
+             plus sign or spaces (use a real dot, not [dot]). Then
+             delete data-social-placeholder="WhatsApp" from that link.
+             Facebook: connected to https://www.facebook.com/BobasSchool/
+             To change it later, replace that address in the Facebook
+             link below. It opens in a new tab.
+             Instagram: connected to https://www.instagram.com/bobas.schools/
+             To change it later, replace that address in the Instagram
+             link below. It opens in a new tab. -->
+            <div class="footer-social">
+              <a
+                class="whatsapp-small"
+                href="#"
+                data-social-placeholder="WhatsApp"
+                aria-label="Bobas Schools on WhatsApp. Link to be added."
+                target="_blank"
+                rel="noopener"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.3-1.1A8.5 8.5 0 1 0 12 3.5Z" />
+                  <path
+                    d="M9 8.2c.2-.5.5-.5.8-.5h.4c.2 0 .5 0 .7.6l.7 1.7c.1.3 0 .5-.2.8l-.5.6c.6 1.2 1.5 2.1 2.7 2.7l.6-.5c.3-.2.5-.3.8-.2l1.7.7c.6.2.6.5.6.7v.4c0 .3-.2.7-.6.9-.6.3-1.4.4-2.7-.1-2.8-1-5.7-3.9-6.6-6.7-.4-1.2-.2-1.9.1-2.4Z"
+                    fill="currentColor"
+                    stroke="none"
+                  />
+                </svg>
+                WhatsApp
+              </a>
+              <a
+                class="social-icon"
+                href="https://www.facebook.com/BobasSchool/"
+                target="_blank"
+                rel="noopener"
+                aria-label="Bobas Schools on Facebook"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5Z"
+                  />
+                </svg>
+              </a>
+              <a
+                class="social-icon"
+                href="https://www.instagram.com/bobas.schools/"
+                target="_blank"
+                rel="noopener"
+                aria-label="Bobas Schools on Instagram"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  aria-hidden="true"
+                >
+                  <rect x="4" y="4" width="16" height="16" rx="5" />
+                  <circle cx="12" cy="12" r="3.6" />
+                  <circle cx="17.1" cy="6.9" r=".7" fill="currentColor" stroke="none" />
+                </svg>
+              </a>
+            </div>
+            <p class="social-note" data-social-note hidden role="status"></p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span
+            >© 2026 Bobas International Group of Schools, Ikere-Ekiti, Nigeria. All Rights
+            Reserved.</span
+          >
+          <span>Est. 1992</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- All behaviour lives in js/main.js -->
+    <script src="js/main.js"></script>
+  </body>
+</html>

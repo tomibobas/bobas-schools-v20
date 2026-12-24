@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light" />
+    <title>Gallery | Bobas International Group of Schools</title>
+    <meta
+      name="description"
+      content="Bobas International Group of Schools, Ikere-Ekiti, Ekiti State, Nigeria. Est. 1992. Rooted in faith, growing in wisdom, led with love."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- All styles live in css/style.css -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="gallery">
+    <!-- ============================================================
+     NAVIGATION BAR (same on every page)
+     Logo, page links, dropdown menus, search magnifying glass
+     and the yellow Give button.
+     ============================================================ -->
+    <header class="site-header">
+      <div class="wrap bar">
+        <a class="brand" href="index.html" data-nav="home">
+          <img src="pictures/logo.png" alt="Bobas High School crest" />
+          <span><b>Bobas Schools</b><span>Ikere-Ekiti, Nigeria</span></span>
+        </a>
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+        <nav class="main-nav" id="main-nav" aria-label="Main">
+          <a href="index.html" data-nav="home" class="active">Home</a>
+          <div class="nav-drop">
+            <a href="about.html" data-nav="about" class="drop-link">About</a
+            ><button
+              type="button"
+              class="drop-btn"
+              aria-label="Open About menu"
+              aria-expanded="false"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="drop-menu">
+              <a href="about.html?tab=history" data-nav="about" data-go-tab="history">Our History</a>
+              <a href="about.html?tab=mission" data-nav="about" data-go-tab="mission">Mission &amp; Vision</a>
+              <a href="about.html?tab=prayer" data-nav="about" data-go-tab="prayer">Prayer &amp; Anthem</a>
+              <a href="about.html?tab=management" data-nav="about" data-go-tab="management">Management</a>
+              <a href="about.html?tab=achievements" data-nav="about" data-go-tab="achievements">Achievements</a>
+              <a href="gallery.html" data-nav="gallery">Gallery</a>
+            </div>
+          </div>
+          <div class="nav-drop">
+            <a href="academics.html" data-nav="academics" class="drop-link">Academics</a
+            ><button
+              type="button"
+              class="drop-btn"
+              aria-label="Open Academics menu"
+              aria-expanded="false"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="drop-menu">
+              <a href="academics.html#academics-levels" data-nav="academics" data-go-to="#academics-levels">Every stage</a>
+              <a href="academics.html#school-life" data-nav="academics" data-go-to="#school-life">More Than the Classroom</a>
+              <a href="academics.html#academics-record" data-nav="academics" data-go-to="#academics-record">Our Record</a>
+            </div>
+          </div>
+          <a href="portals.html" data-nav="portals">Portals</a>
+          <div class="nav-drop">
+            <a href="admissions.html" data-nav="admissions" class="drop-link">Admissions</a
+            ><button
+              type="button"
+              class="drop-btn"
+              aria-label="Open Admissions menu"
+              aria-expanded="false"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="drop-menu">
+              <a href="admissions.html#admissions-steps" data-nav="admissions" data-go-to="#admissions-steps">How to Apply</a>
+              <a href="admissions.html#admissions-screening" data-nav="admissions" data-go-to="#admissions-screening">Requirements</a>
+              <a href="admissions.html#admissions-fees" data-nav="admissions" data-go-to="#admissions-fees">Fees</a>
+            </div>
+          </div>
+          <a href="contact.html" data-nav="contact">Contact</a>
+          <div class="site-search">
+            <button
+              type="button"
+              class="search-toggle"
+              id="search-toggle"
+              aria-label="Search Bobas Schools"
+              aria-expanded="false"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <circle cx="11" cy="11" r="7" />
+                <path d="m20 20-3.8-3.8" />
+              </svg>
+            </button>
+            <div class="search-field" id="search-field" hidden>
+              <input
+                id="site-search-input"
+                type="search"
+                placeholder="Search Bobas"
+                aria-label="Search Bobas Schools"
+                autocomplete="off"
+                role="combobox"
+                aria-expanded="false"
+                aria-controls="search-results"
+              />
+              <div class="search-results" id="search-results" role="listbox" hidden></div>
+            </div>
+          </div>
+          <a href="give.html" data-nav="give" class="give-btn">Give</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ============================================================
+     GALLERY PAGE
+     All school photos. Click a photo to expand it.
+     ============================================================ -->
+    <div class="view approved-view" id="view-gallery">
+      <section class="gallery pad" id="gallery">
+        <div class="wrap">
+          <h1 class="big">Bobas, in pictures.</h1>
+          <!-- EDIT HERE: GALLERY PHOTOS AND CAPTIONS. Each <figure> is one
+           photo: the img src is the file in the pictures folder, alt is
+           the description, and <figcaption> is the caption underneath.
+           Copy a whole <figure> block to add a photo. -->
+          <div class="gallery-grid">
+            <figure>
+              <button
+                type="button"
+                class="gal-btn"
+                aria-label="Expand photo: In front of the school sign"
+              >
+                <img
+                  src="pictures/bbs2.jpg"
+                  alt="Students in navy blazers and straw hats in front of the Bobas High School sign"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>In front of the school sign</figcaption>
+            </figure>
+            <figure>
+              <button type="button" class="gal-btn" aria-label="Expand photo: Reading together">
+                <img
+                  src="pictures/bbs5.jpg"
+                  alt="Three Bobas pupils in light blue uniforms reading a Nigerian English textbook together"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>Reading together</figcaption>
+            </figure>
+            <figure>
+              <button
+                type="button"
+                class="gal-btn"
+                aria-label="Expand photo: In the science laboratory"
+              >
+                <img
+                  src="pictures/bbs7.jpeg"
+                  alt="Bobas students in white coats working in the science laboratory"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>In the science laboratory</figcaption>
+            </figure>
+            <figure>
+              <button type="button" class="gal-btn" aria-label="Expand photo: Our youngest pupils">
+                <img
+                  src="pictures/bbs21.jpg"
+                  alt="Young Bobas pupils in light blue uniforms walking across the school grounds"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>Our youngest pupils</figcaption>
+            </figure>
+            <figure>
+              <button type="button" class="gal-btn" aria-label="Expand photo: Young Bobas pupils">
+                <img
+                  src="pictures/bbs11.jpg"
+                  alt="Young Bobas pupils in light blue uniforms smiling together at school"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>Young Bobas pupils</figcaption>
+            </figure>
+            <figure>
+              <button
+                type="button"
+                class="gal-btn"
+                aria-label="Expand photo: Games on the sports court"
+              >
+                <img
+                  src="pictures/bbs8.jpeg"
+                  alt="Students playing on the school sports court, with the hills of Ikere-Ekiti behind"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>Games on the sports court</figcaption>
+            </figure>
+            <figure>
+              <button
+                type="button"
+                class="gal-btn"
+                aria-label="Expand photo: In blazers and straw hats"
+              >
+                <img
+                  src="pictures/bbs3.jpg"
+                  alt="Bobas students in navy blazers, ties and straw hats in front of a school board"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>In blazers and straw hats</figcaption>
+            </figure>
+            <figure>
+              <button
+                type="button"
+                class="gal-btn"
+                aria-label="Expand photo: Football teams lining up"
+              >
+                <img
+                  src="pictures/bbs25.jpg"
+                  alt="Two football teams in green and dark kits lining up and shaking hands on the school field"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>Football teams lining up</figcaption>
+            </figure>
+            <figure>
+              <button type="button" class="gal-btn" aria-label="Expand photo: Gathered in the hall">
+                <img
+                  src="pictures/bbs14.jpg"
+                  alt="Bobas students seated together in the school hall"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>Gathered in the hall</figcaption>
+            </figure>
+            <figure>
+              <button
+                type="button"
+                class="gal-btn"
+                aria-label="Expand photo: Outside the classroom block"
+              >
+                <img
+                  src="pictures/bbs1.jpg"
+                  alt="Bobas students in uniform outside the blue and yellow classroom block"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>Outside the classroom block</figcaption>
+            </figure>
+            <figure>
+              <button type="button" class="gal-btn" aria-label="Expand photo: In the classroom">
+                <img
+                  src="pictures/bbs20.jpg"
+                  alt="Bobas students working at desks in a classroom"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>In the classroom</figcaption>
+            </figure>
+            <figure>
+              <button
+                type="button"
+                class="gal-btn"
+                aria-label="Expand photo: In the woodwork workshop"
+              >
+                <img
+                  src="pictures/bbs23.jpg"
+                  alt="Bobas students gathered around a woodwork machine in the workshop, with their teachers"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>In the woodwork workshop</figcaption>
+            </figure>
+            <figure>
+              <button type="button" class="gal-btn" aria-label="Expand photo: Smiles at Bobas">
+                <img
+                  src="pictures/bbs9.jpeg"
+                  alt="Four Bobas students in blazers and straw hats smiling in front of a school board"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>Smiles at Bobas</figcaption>
+            </figure>
+            <figure>
+              <button type="button" class="gal-btn" aria-label="Expand photo: Bobas pupils at EKTV">
+                <img
+                  src="pictures/bbs22.jpg"
+                  alt="Bobas pupils in light blue uniforms at the EKTV studio"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>Bobas pupils at EKTV</figcaption>
+            </figure>
+            <figure>
+              <button
+                type="button"
+                class="gal-btn"
+                aria-label="Expand photo: Holding up their school shirts"
+              >
+                <img
+                  src="pictures/bbs26.jpg"
+                  alt="Bobas children holding up their cream school shirts together"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>Holding up their school shirts</figcaption>
+            </figure>
+            <figure>
+              <button type="button" class="gal-btn" aria-label="Expand photo: On the school field">
+                <img
+                  src="pictures/bbs27.jpg"
+                  alt="Bobas pupils in white school shirts and red trousers standing on the school field"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>On the school field</figcaption>
+            </figure>
+            <figure>
+              <button
+                type="button"
+                class="gal-btn"
+                aria-label="Expand photo: Together outside the classroom block"
+              >
+                <img
+                  src="pictures/bbs4.jpg"
+                  alt="Bobas students in navy uniforms with light blue stripes standing together outside a yellow classroom block"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>Together outside the classroom block</figcaption>
+            </figure>
+            <figure>
+              <button
+                type="button"
+                class="gal-btn"
+                aria-label="Expand photo: Career Orientation Day"
+              >
+                <img
+                  src="pictures/bbs29.jpg"
+                  alt="Bobas students and adults in front of a Career Orientation Day banner"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>Career Orientation Day</figcaption>
+            </figure>
+            <figure>
+              <button type="button" class="gal-btn" aria-label="Expand photo: Assembly in the hall">
+                <img
+                  src="pictures/bbs15.jpg"
+                  alt="Students seated on benches in the hall while a speaker addresses them"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>Assembly in the hall</figcaption>
+            </figure>
+            <figure>
+              <button type="button" class="gal-btn" aria-label="Expand photo: Listening together">
+                <img
+                  src="pictures/bbs16.jpg"
+                  alt="Bobas students seated close together in the hall, listening"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>Listening together</figcaption>
+            </figure>
+            <figure>
+              <button type="button" class="gal-btn" aria-label="Expand photo: The school grounds">
+                <img
+                  src="pictures/bbs10.jpg"
+                  alt="The Bobas grounds in Ikere-Ekiti, with palm trees and trimmed hedges"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>The school grounds</figcaption>
+            </figure>
+            <figure>
+              <button
+                type="button"
+                class="gal-btn"
+                aria-label="Expand photo: The classroom block and lawn"
+              >
+                <img
+                  src="pictures/bbs12.jpg"
+                  alt="A two storey Bobas classroom block beside a green lawn, with palm trees and hills behind"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>The classroom block and lawn</figcaption>
+            </figure>
+            <figure>
+              <button type="button" class="gal-btn" aria-label="Expand photo: On the courtyard">
+                <img
+                  src="pictures/bbs17.png"
+                  alt="Students on the open courtyard in front of a Bobas classroom block"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>On the courtyard</figcaption>
+            </figure>
+            <figure>
+              <button
+                type="button"
+                class="gal-btn"
+                aria-label="Expand photo: Prof. and Chief (Mrs.) Olofinboba"
+              >
+                <img
+                  src="pictures/bbs0.jpg"
+                  alt="Prof. M.O. Olofinboba and Chief (Mrs.) Jolaade Olofinboba, proprietors of Bobas Schools, in traditional dress"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>Prof. and Chief (Mrs.) Olofinboba</figcaption>
+            </figure>
+            <figure>
+              <button
+                type="button"
+                class="gal-btn"
+                aria-label="Expand photo: The Bobas team in blue"
+              >
+                <img
+                  src="pictures/bbs28.jpg"
+                  alt="Adults in matching blue Bobas shirts standing together outdoors at the school"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>The Bobas team in blue</figcaption>
+            </figure>
+            <figure>
+              <button
+                type="button"
+                class="gal-btn"
+                aria-label="Expand photo: A meeting in a classroom"
+              >
+                <img
+                  src="pictures/bbs24.jpg"
+                  alt="Adults seated at a long table in a classroom, in front of the chalkboard"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>A meeting in a classroom</figcaption>
+            </figure>
+            <figure>
+              <button type="button" class="gal-btn" aria-label="Expand photo: A meeting at school">
+                <img
+                  src="pictures/bbs30.jpg"
+                  alt="Adults seated around a long table with papers in a Bobas classroom"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>A meeting at school</figcaption>
+            </figure>
+            <figure>
+              <button type="button" class="gal-btn" aria-label="Expand photo: The dormitory">
+                <img src="pictures/bbs13.jpg" alt="Bunk beds in a Bobas dormitory" loading="lazy" />
+              </button>
+              <figcaption>The dormitory</figcaption>
+            </figure>
+            <figure>
+              <button type="button" class="gal-btn" aria-label="Expand photo: Inside the dormitory">
+                <img
+                  src="pictures/bbs18.jpeg"
+                  alt="Bunk beds, wardrobes and curtains inside a Bobas dormitory"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>Inside the dormitory</figcaption>
+            </figure>
+            <figure>
+              <button type="button" class="gal-btn" aria-label="Expand photo: A dormitory room">
+                <img
+                  src="pictures/bbs19.jpg"
+                  alt="Two bunk beds in a Bobas dormitory room, beside a bright window"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>A dormitory room</figcaption>
+            </figure>
+            <figure>
+              <button
+                type="button"
+                class="gal-btn"
+                aria-label="Expand photo: Bobas High School, Ikere-Ekiti"
+              >
+                <img
+                  src="pictures/bbs6.jpg"
+                  alt="Bobas students in navy blazers standing in front of the school boards"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>Bobas High School, Ikere-Ekiti</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Gallery photo"
+      hidden
+    >
+      <button type="button" class="lb-close" id="lb-close" aria-label="Close photo">&times;</button>
+      <button type="button" class="lb-prev" id="lb-prev" aria-label="Previous photo">
+        &#8592;
+      </button>
+      <img id="lb-img" src="pictures/bbs2.jpg" alt="" />
+      <p class="lb-caption" id="lb-caption"></p>
+      <p class="lb-count" id="lb-count"></p>
+      <button type="button" class="lb-next" id="lb-next" aria-label="Next photo">&#8594;</button>
+    </div>
+
+    <!-- ============================================================
+     FOOTER (same on every page)
+     Explore links, contact details, WhatsApp and
+     Facebook / Instagram links, copyright line.
+     ============================================================ -->
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <img class="crest" src="pictures/logo.png" alt="Bobas crest" />
+            <h4>Bobas International Group of Schools</h4>
+            <p>
+              Rooted in faith, growing in wisdom, led with love.<br />
+              Ikere-Ekiti, Ekiti State, Nigeria · Est. 1992
+            </p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <a href="about.html" data-nav="about">About Us</a>
+            <a href="academics.html" data-nav="academics">Academics</a>
+            <a href="portals.html" data-nav="portals">Portals</a>
+            <a href="admissions.html" data-nav="admissions">Admissions</a>
+            <a href="give.html" data-nav="give">Give</a>
+          </div>
+          <div>
+            <h4>Contact</h4>
+            <p>
+              Bobas High School, Prof. Olofinboba Road,<br />
+              P.O. Box 110, Ikere-Ekiti, Nigeria
+            </p>
+            <a href="mailto:info@bobasinternational.edu">info@bobasinternational.edu</a>
+            <!-- EDIT HERE: SOCIAL LINKS (WhatsApp, Facebook, Instagram).
+             WhatsApp: the old number no longer exists, so the green
+             WhatsApp button below is a placeholder for now. When the
+             school supplies a current number, replace its href="#"
+             with the WhatsApp link, which is https://wa[dot]me/
+             followed by the number in international format with no
+             plus sign or spaces (use a real dot, not [dot]). Then
+             delete data-social-placeholder="WhatsApp" from that link.
+             Facebook: connected to https://www.facebook.com/BobasSchool/
+             To change it later, replace that address in the Facebook
+             link below. It opens in a new tab.
+             Instagram: connected to https://www.instagram.com/bobas.schools/
+             To change it later, replace that address in the Instagram
+             link below. It opens in a new tab. -->
+            <div class="footer-social">
+              <a
+                class="whatsapp-small"
+                href="#"
+                data-social-placeholder="WhatsApp"
+                aria-label="Bobas Schools on WhatsApp. Link to be added."
+                target="_blank"
+                rel="noopener"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.3-1.1A8.5 8.5 0 1 0 12 3.5Z" />
+                  <path
+                    d="M9 8.2c.2-.5.5-.5.8-.5h.4c.2 0 .5 0 .7.6l.7 1.7c.1.3 0 .5-.2.8l-.5.6c.6 1.2 1.5 2.1 2.7 2.7l.6-.5c.3-.2.5-.3.8-.2l1.7.7c.6.2.6.5.6.7v.4c0 .3-.2.7-.6.9-.6.3-1.4.4-2.7-.1-2.8-1-5.7-3.9-6.6-6.7-.4-1.2-.2-1.9.1-2.4Z"
+                    fill="currentColor"
+                    stroke="none"
+                  />
+                </svg>
+                WhatsApp
+              </a>
+              <a
+                class="social-icon"
+                href="https://www.facebook.com/BobasSchool/"
+                target="_blank"
+                rel="noopener"
+                aria-label="Bobas Schools on Facebook"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5Z"
+                  />
+                </svg>
+              </a>
+              <a
+                class="social-icon"
+                href="https://www.instagram.com/bobas.schools/"
+                target="_blank"
+                rel="noopener"
+                aria-label="Bobas Schools on Instagram"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  aria-hidden="true"
+                >
+                  <rect x="4" y="4" width="16" height="16" rx="5" />
+                  <circle cx="12" cy="12" r="3.6" />
+                  <circle cx="17.1" cy="6.9" r=".7" fill="currentColor" stroke="none" />
+                </svg>
+              </a>
+            </div>
+            <p class="social-note" data-social-note hidden role="status"></p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span
+            >© 2026 Bobas International Group of Schools, Ikere-Ekiti, Nigeria. All Rights
+            Reserved.</span
+          >
+          <span>Est. 1992</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- All behaviour lives in js/main.js -->
+    <script src="js/main.js"></script>
+  </body>
+</html>

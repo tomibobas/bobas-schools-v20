@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light" />
+    <title>Sponsor a Student | Bobas International Group of Schools</title>
+    <meta
+      name="description"
+      content="Bobas International Group of Schools, Ikere-Ekiti, Ekiti State, Nigeria. Est. 1992. Rooted in faith, growing in wisdom, led with love."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- All styles live in css/style.css -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="sponsor">
+    <!-- ============================================================
+     NAVIGATION BAR (same on every page)
+     Logo, page links, dropdown menus, search magnifying glass
+     and the yellow Give button.
+     ============================================================ -->
+    <header class="site-header">
+      <div class="wrap bar">
+        <a class="brand" href="index.html" data-nav="home">
+          <img src="pictures/logo.png" alt="Bobas High School crest" />
+          <span><b>Bobas Schools</b><span>Ikere-Ekiti, Nigeria</span></span>
+        </a>
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+        <nav class="main-nav" id="main-nav" aria-label="Main">
+          <a href="index.html" data-nav="home" class="active">Home</a>
+          <div class="nav-drop">
+            <a href="about.html" data-nav="about" class="drop-link">About</a
+            ><button
+              type="button"
+              class="drop-btn"
+              aria-label="Open About menu"
+              aria-expanded="false"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="drop-menu">
+              <a href="about.html?tab=history" data-nav="about" data-go-tab="history">Our History</a>
+              <a href="about.html?tab=mission" data-nav="about" data-go-tab="mission">Mission &amp; Vision</a>
+              <a href="about.html?tab=prayer" data-nav="about" data-go-tab="prayer">Prayer &amp; Anthem</a>
+              <a href="about.html?tab=management" data-nav="about" data-go-tab="management">Management</a>
+              <a href="about.html?tab=achievements" data-nav="about" data-go-tab="achievements">Achievements</a>
+              <a href="gallery.html" data-nav="gallery">Gallery</a>
+            </div>
+          </div>
+          <div class="nav-drop">
+            <a href="academics.html" data-nav="academics" class="drop-link">Academics</a
+            ><button
+              type="button"
+              class="drop-btn"
+              aria-label="Open Academics menu"
+              aria-expanded="false"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="drop-menu">
+              <a href="academics.html#academics-levels" data-nav="academics" data-go-to="#academics-levels">Every stage</a>
+              <a href="academics.html#school-life" data-nav="academics" data-go-to="#school-life">More Than the Classroom</a>
+              <a href="academics.html#academics-record" data-nav="academics" data-go-to="#academics-record">Our Record</a>
+            </div>
+          </div>
+          <a href="portals.html" data-nav="portals">Portals</a>
+          <div class="nav-drop">
+            <a href="admissions.html" data-nav="admissions" class="drop-link">Admissions</a
+            ><button
+              type="button"
+              class="drop-btn"
+              aria-label="Open Admissions menu"
+              aria-expanded="false"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="drop-menu">
+              <a href="admissions.html#admissions-steps" data-nav="admissions" data-go-to="#admissions-steps">How to Apply</a>
+              <a href="admissions.html#admissions-screening" data-nav="admissions" data-go-to="#admissions-screening">Requirements</a>
+              <a href="admissions.html#admissions-fees" data-nav="admissions" data-go-to="#admissions-fees">Fees</a>
+            </div>
+          </div>
+          <a href="contact.html" data-nav="contact">Contact</a>
+          <div class="site-search">
+            <button
+              type="button"
+              class="search-toggle"
+              id="search-toggle"
+              aria-label="Search Bobas Schools"
+              aria-expanded="false"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <circle cx="11" cy="11" r="7" />
+                <path d="m20 20-3.8-3.8" />
+              </svg>
+            </button>
+            <div class="search-field" id="search-field" hidden>
+              <input
+                id="site-search-input"
+                type="search"
+                placeholder="Search Bobas"
+                aria-label="Search Bobas Schools"
+                autocomplete="off"
+                role="combobox"
+                aria-expanded="false"
+                aria-controls="search-results"
+              />
+              <div class="search-results" id="search-results" role="listbox" hidden></div>
+            </div>
+          </div>
+          <a href="give.html" data-nav="give" class="give-btn">Give</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ==================================================================
+     SPONSOR A STUDENT PAGE: START
+     Optional one page view. Delete from here to SPONSOR A STUDENT
+     VIEW: END to remove it. EDIT HERE comments below show where the
+     school can add the real places, amount and student profiles.
+     ================================================================== -->
+
+    <!-- ============================================================
+     SPONSOR A STUDENT PAGE (optional)
+     One-pager reached from the Give page. Fenced with
+     SPONSOR A STUDENT PAGE comments so it can be deleted.
+     ============================================================ -->
+    <div class="view" id="view-sponsor">
+      <section class="page-hero" id="sponsor-start">
+        <div class="wrap">
+          <h1>Sponsor a student.</h1>
+          <p>
+            Choose one student at Bobas and help with the things they need for school. Give once, or
+            give again when you choose.
+          </p>
+        </div>
+      </section>
+
+      <section class="block sponsor-intro watermarked">
+        <div class="wrap">
+          <div class="sponsor-copy">
+            <h2 class="title">No long term commitment.</h2>
+            <p>
+              Sponsoring a student here is not a contract. You can give one time and stop there, or
+              come back and give again when you are able. The choice is always yours.
+            </p>
+            <p>
+              The school office will confirm that the student you choose still has a place open
+              before you give.
+            </p>
+          </div>
+
+          <!-- EDIT HERE: places open, the amount for one student and the amount raised.
+           They stay at 0 and $0 until the school sets the real numbers. -->
+          <div class="capacity-grid" aria-label="Sponsor places and amount">
+            <div class="capacity"><strong>0</strong><span>Places open</span></div>
+            <div class="capacity"><strong>$0</strong><span>For one student</span></div>
+            <div class="capacity"><strong>$0</strong><span>Raised so far</span></div>
+          </div>
+          <p class="placeholder-note">
+            These are placeholders until the school sets the real numbers.
+          </p>
+        </div>
+      </section>
+
+      <section class="block sponsor-students">
+        <div class="wrap">
+          <h2 class="title">Students you can sponsor.</h2>
+
+          <!-- EDIT HERE: student profiles. Replace each photo placeholder, student name,
+           class and $0 amount only with details the school has approved.
+           Copy one whole student card to add another student. -->
+          <div class="student-grid">
+            <article class="student-card">
+              <div class="student-photo" aria-label="Photo placeholder">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="8" r="4" />
+                  <path d="M4.5 20.5c1.4-3.7 4-5.5 7.5-5.5s6.1 1.8 7.5 5.5" />
+                </svg>
+                <span>Photo placeholder</span>
+              </div>
+              <div class="student-body">
+                <h3>Student name</h3>
+                <p>Class</p>
+                <div class="student-amount"><span>Amount</span><b>$0</b></div>
+              </div>
+            </article>
+
+            <article class="student-card">
+              <div class="student-photo" aria-label="Photo placeholder">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="8" r="4" />
+                  <path d="M4.5 20.5c1.4-3.7 4-5.5 7.5-5.5s6.1 1.8 7.5 5.5" />
+                </svg>
+                <span>Photo placeholder</span>
+              </div>
+              <div class="student-body">
+                <h3>Student name</h3>
+                <p>Class</p>
+                <div class="student-amount"><span>Amount</span><b>$0</b></div>
+              </div>
+            </article>
+
+            <article class="student-card">
+              <div class="student-photo" aria-label="Photo placeholder">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="8" r="4" />
+                  <path d="M4.5 20.5c1.4-3.7 4-5.5 7.5-5.5s6.1 1.8 7.5 5.5" />
+                </svg>
+                <span>Photo placeholder</span>
+              </div>
+              <div class="student-body">
+                <h3>Student name</h3>
+                <p>Class</p>
+                <div class="student-amount"><span>Amount</span><b>$0</b></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="block sponsor-covers watermarked">
+        <div class="wrap">
+          <h2 class="title">What your gift goes towards.</h2>
+          <div class="covers-grid">
+            <article class="cover">
+              <span class="ic"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M8.5 4 4 6.5 6 11l2-1v10h8V10l2 1 2-4.5L15.5 4a3.5 3.5 0 0 1-7 0Z" />
+                  <path d="M12 8v5M10.4 8.6 12 10l1.6-1.4" /></svg
+              ></span>
+              <h3>Uniform</h3>
+            </article>
+            <article class="cover">
+              <span class="ic"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 6c-1.8-1.5-4.5-2-8-2v14c3.5 0 6.2.5 8 2 1.8-1.5 4.5-2 8-2V4c-3.5 0-6.2.5-8 2Z"
+                  />
+                  <path d="M12 6v14M7 8.5c1.2.1 2.2.4 3 .8M17 8.5c-1.2.1-2.2.4-3 .8" /></svg
+              ></span>
+              <h3>Books and learning materials</h3>
+            </article>
+            <article class="cover">
+              <span class="ic"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M8 3.5c-1 1.4 1 2.2 0 3.6M12 3.5c-1 1.4 1 2.2 0 3.6M16 3.5c-1 1.4 1 2.2 0 3.6"
+                  />
+                  <path d="M3.5 11h17a8.5 8.5 0 0 1-17 0Z" />
+                  <path d="M8 21h8" /></svg
+              ></span>
+              <h3>Meals</h3>
+            </article>
+            <article class="cover">
+              <span class="ic"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M6 3.5h8L18.5 8v12.5h-12.5Z" />
+                  <path d="M14 3.5V8h4.5M9 14.5l2 2 4-4.5" /></svg
+              ></span>
+              <h3>Exam fees</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="block sponsor-how">
+        <div class="wrap">
+          <h2 class="title">How it works.</h2>
+          <div class="steps">
+            <article class="step">
+              <span class="num">1</span>
+              <div>
+                <h3>Choose a student</h3>
+                <p>Look through the students above and choose one you would like to support.</p>
+              </div>
+            </article>
+            <article class="step">
+              <span class="num">2</span>
+              <div>
+                <h3>Message the school office</h3>
+                <p>
+                  Send the school office a WhatsApp message. The office can confirm that the place
+                  is still open and tell you what to do next.
+                </p>
+              </div>
+            </article>
+            <article class="step">
+              <span class="num">3</span>
+              <div>
+                <h3>Send your gift</h3>
+                <p>Giving will go through PledgeStar, so card details never touch this site.</p>
+              </div>
+            </article>
+            <article class="step">
+              <span class="num">4</span>
+              <div>
+                <h3>Give again only if you choose</h3>
+                <p>
+                  There is no contract and no payment will be taken again unless you choose to give
+                  again.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- EDIT HERE: PledgeStar. Replace this box with the school's PledgeStar
+           link or button when the account is connected. -->
+          <div class="pledge-box">
+            <h3>PledgeStar is not connected yet.</h3>
+            <p>
+              When the school account is ready, the giving button will open PledgeStar. No payment
+              can be taken here today.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="block sponsor-talk watermarked">
+        <div class="wrap talk-grid">
+          <div class="talk-copy">
+            <h2 class="title">Talk to the school office.</h2>
+            <p>
+              WhatsApp is the best way to reach the school office. Message the office first if you
+              would like to sponsor a student or ask a question.
+            </p>
+            <p class="office-rule">
+              All communication goes through the school office, never directly with a child. Please
+              do not ask for a student's personal contact details.
+            </p>
+            <div class="talk-actions">
+              <!-- EDIT HERE: WhatsApp. The old number no longer exists,
+               so this button is a placeholder. When the school supplies
+               a current number, replace href="#" below with the
+               WhatsApp link, https://wa[dot]me/ followed by the number
+               in international format with no plus sign or spaces
+               (use a real dot, not [dot]), then delete
+               data-social-placeholder="WhatsApp". -->
+              <a
+                class="whatsapp-btn"
+                href="#"
+                data-social-placeholder="WhatsApp"
+                aria-label="Bobas Schools on WhatsApp. Link to be added."
+                target="_blank"
+                rel="noopener"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.3-1.1A8.5 8.5 0 1 0 12 3.5Z" />
+                  <path
+                    d="M9 8.2c.2-.5.5-.5.8-.5h.4c.2 0 .5 0 .7.6l.7 1.7c.1.3 0 .5-.2.8l-.5.6c.6 1.2 1.5 2.1 2.7 2.7l.6-.5c.3-.2.5-.3.8-.2l1.7.7c.6.2.6.5.6.7v.4c0 .3-.2.7-.6.9-.6.3-1.4.4-2.7-.1-2.8-1-5.7-3.9-6.6-6.7-.4-1.2-.2-1.9.1-2.4Z"
+                    fill="currentColor"
+                    stroke="none"
+                  />
+                </svg>
+                Message us on WhatsApp
+              </a>
+              <!-- EDIT HERE: Facebook is connected to
+               https://www.facebook.com/BobasSchool/ and opens in a new
+               tab. To change it later, replace that address below.
+               EDIT HERE: Instagram. Connected to
+               https://www.instagram.com/bobas.schools/ and opens in a new
+               tab. To change it later, replace that address below. It opens
+               in a new tab. -->
+              <div class="social-links">
+                <a
+                  class="social-link"
+                  href="https://www.facebook.com/BobasSchool/"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Bobas Schools on Facebook"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5Z"
+                    />
+                  </svg>
+                  Facebook
+                </a>
+                <a
+                  class="social-link"
+                  href="https://www.instagram.com/bobas.schools/"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Bobas Schools on Instagram"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                  >
+                    <rect x="4" y="4" width="16" height="16" rx="5" />
+                    <circle cx="12" cy="12" r="3.6" />
+                    <circle cx="17.1" cy="6.9" r=".7" fill="currentColor" stroke="none" />
+                  </svg>
+                  Instagram <small>Link to be added</small>
+                </a>
+              </div>
+              <p class="social-note" data-social-note hidden role="status"></p>
+            </div>
+          </div>
+          <img
+            src="pictures/bbs9.jpeg"
+            alt="Four Bobas students in blazers and straw hats smiling in front of a school board"
+            loading="lazy"
+          />
+        </div>
+      </section>
+    </div>
+    <!-- SPONSOR A STUDENT PAGE: END -->
+
+    <!-- ============================================================
+     FOOTER (same on every page)
+     Explore links, contact details, WhatsApp and
+     Facebook / Instagram links, copyright line.
+     ============================================================ -->
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <img class="crest" src="pictures/logo.png" alt="Bobas crest" />
+            <h4>Bobas International Group of Schools</h4>
+            <p>
+              Rooted in faith, growing in wisdom, led with love.<br />
+              Ikere-Ekiti, Ekiti State, Nigeria · Est. 1992
+            </p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <a href="about.html" data-nav="about">About Us</a>
+            <a href="academics.html" data-nav="academics">Academics</a>
+            <a href="portals.html" data-nav="portals">Portals</a>
+            <a href="admissions.html" data-nav="admissions">Admissions</a>
+            <a href="give.html" data-nav="give">Give</a>
+          </div>
+          <div>
+            <h4>Contact</h4>
+            <p>
+              Bobas High School, Prof. Olofinboba Road,<br />
+              P.O. Box 110, Ikere-Ekiti, Nigeria
+            </p>
+            <a href="mailto:info@bobasinternational.edu">info@bobasinternational.edu</a>
+            <!-- EDIT HERE: SOCIAL LINKS (WhatsApp, Facebook, Instagram).
+             WhatsApp: the old number no longer exists, so the green
+             WhatsApp button below is a placeholder for now. When the
+             school supplies a current number, replace its href="#"
+             with the WhatsApp link, which is https://wa[dot]me/
+             followed by the number in international format with no
+             plus sign or spaces (use a real dot, not [dot]). Then
+             delete data-social-placeholder="WhatsApp" from that link.
+             Facebook: connected to https://www.facebook.com/BobasSchool/
+             To change it later, replace that address in the Facebook
+             link below. It opens in a new tab.
+             Instagram: connected to https://www.instagram.com/bobas.schools/
+             To change it later, replace that address in the Instagram
+             link below. It opens in a new tab. -->
+            <div class="footer-social">
+              <a
+                class="whatsapp-small"
+                href="#"
+                data-social-placeholder="WhatsApp"
+                aria-label="Bobas Schools on WhatsApp. Link to be added."
+                target="_blank"
+                rel="noopener"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.3-1.1A8.5 8.5 0 1 0 12 3.5Z" />
+                  <path
+                    d="M9 8.2c.2-.5.5-.5.8-.5h.4c.2 0 .5 0 .7.6l.7 1.7c.1.3 0 .5-.2.8l-.5.6c.6 1.2 1.5 2.1 2.7 2.7l.6-.5c.3-.2.5-.3.8-.2l1.7.7c.6.2.6.5.6.7v.4c0 .3-.2.7-.6.9-.6.3-1.4.4-2.7-.1-2.8-1-5.7-3.9-6.6-6.7-.4-1.2-.2-1.9.1-2.4Z"
+                    fill="currentColor"
+                    stroke="none"
+                  />
+                </svg>
+                WhatsApp
+              </a>
+              <a
+                class="social-icon"
+                href="https://www.facebook.com/BobasSchool/"
+                target="_blank"
+                rel="noopener"
+                aria-label="Bobas Schools on Facebook"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5Z"
+                  />
+                </svg>
+              </a>
+              <a
+                class="social-icon"
+                href="https://www.instagram.com/bobas.schools/"
+                target="_blank"
+                rel="noopener"
+                aria-label="Bobas Schools on Instagram"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  aria-hidden="true"
+                >
+                  <rect x="4" y="4" width="16" height="16" rx="5" />
+                  <circle cx="12" cy="12" r="3.6" />
+                  <circle cx="17.1" cy="6.9" r=".7" fill="currentColor" stroke="none" />
+                </svg>
+              </a>
+            </div>
+            <p class="social-note" data-social-note hidden role="status"></p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span
+            >© 2026 Bobas International Group of Schools, Ikere-Ekiti, Nigeria. All Rights
+            Reserved.</span
+          >
+          <span>Est. 1992</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- All behaviour lives in js/main.js -->
+    <script src="js/main.js"></script>
+  </body>
+</html>

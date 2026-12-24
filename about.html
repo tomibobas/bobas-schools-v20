@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light" />
+    <title>About Us | Bobas International Group of Schools</title>
+    <meta
+      name="description"
+      content="Bobas International Group of Schools, Ikere-Ekiti, Ekiti State, Nigeria. Est. 1992. Rooted in faith, growing in wisdom, led with love."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- All styles live in css/style.css -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="about">
+    <!-- ============================================================
+     NAVIGATION BAR (same on every page)
+     Logo, page links, dropdown menus, search magnifying glass
+     and the yellow Give button.
+     ============================================================ -->
+    <header class="site-header">
+      <div class="wrap bar">
+        <a class="brand" href="index.html" data-nav="home">
+          <img src="pictures/logo.png" alt="Bobas High School crest" />
+          <span><b>Bobas Schools</b><span>Ikere-Ekiti, Nigeria</span></span>
+        </a>
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+        <nav class="main-nav" id="main-nav" aria-label="Main">
+          <a href="index.html" data-nav="home" class="active">Home</a>
+          <div class="nav-drop">
+            <a href="about.html" data-nav="about" class="drop-link">About</a
+            ><button
+              type="button"
+              class="drop-btn"
+              aria-label="Open About menu"
+              aria-expanded="false"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="drop-menu">
+              <a href="about.html?tab=history" data-nav="about" data-go-tab="history">Our History</a>
+              <a href="about.html?tab=mission" data-nav="about" data-go-tab="mission">Mission &amp; Vision</a>
+              <a href="about.html?tab=prayer" data-nav="about" data-go-tab="prayer">Prayer &amp; Anthem</a>
+              <a href="about.html?tab=management" data-nav="about" data-go-tab="management">Management</a>
+              <a href="about.html?tab=achievements" data-nav="about" data-go-tab="achievements">Achievements</a>
+              <a href="gallery.html" data-nav="gallery">Gallery</a>
+            </div>
+          </div>
+          <div class="nav-drop">
+            <a href="academics.html" data-nav="academics" class="drop-link">Academics</a
+            ><button
+              type="button"
+              class="drop-btn"
+              aria-label="Open Academics menu"
+              aria-expanded="false"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="drop-menu">
+              <a href="academics.html#academics-levels" data-nav="academics" data-go-to="#academics-levels">Every stage</a>
+              <a href="academics.html#school-life" data-nav="academics" data-go-to="#school-life">More Than the Classroom</a>
+              <a href="academics.html#academics-record" data-nav="academics" data-go-to="#academics-record">Our Record</a>
+            </div>
+          </div>
+          <a href="portals.html" data-nav="portals">Portals</a>
+          <div class="nav-drop">
+            <a href="admissions.html" data-nav="admissions" class="drop-link">Admissions</a
+            ><button
+              type="button"
+              class="drop-btn"
+              aria-label="Open Admissions menu"
+              aria-expanded="false"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="drop-menu">
+              <a href="admissions.html#admissions-steps" data-nav="admissions" data-go-to="#admissions-steps">How to Apply</a>
+              <a href="admissions.html#admissions-screening" data-nav="admissions" data-go-to="#admissions-screening">Requirements</a>
+              <a href="admissions.html#admissions-fees" data-nav="admissions" data-go-to="#admissions-fees">Fees</a>
+            </div>
+          </div>
+          <a href="contact.html" data-nav="contact">Contact</a>
+          <div class="site-search">
+            <button
+              type="button"
+              class="search-toggle"
+              id="search-toggle"
+              aria-label="Search Bobas Schools"
+              aria-expanded="false"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <circle cx="11" cy="11" r="7" />
+                <path d="m20 20-3.8-3.8" />
+              </svg>
+            </button>
+            <div class="search-field" id="search-field" hidden>
+              <input
+                id="site-search-input"
+                type="search"
+                placeholder="Search Bobas"
+                aria-label="Search Bobas Schools"
+                autocomplete="off"
+                role="combobox"
+                aria-expanded="false"
+                aria-controls="search-results"
+              />
+              <div class="search-results" id="search-results" role="listbox" hidden></div>
+            </div>
+          </div>
+          <a href="give.html" data-nav="give" class="give-btn">Give</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ============================================================
+     ABOUT PAGE
+     Built on the Rock header, stats strip, history /
+     mission / prayer and anthem / management / achievements tabs.
+     ============================================================ -->
+    <div class="view" id="view-about">
+      <section class="page-hero">
+        <div class="wrap">
+          <h1>Built on the Rock since 1992.</h1>
+          <p>
+            Discover our history, our values, and the foundation of Bobas International Group of
+            Schools, Ikere-Ekiti.
+          </p>
+        </div>
+      </section>
+      <section class="stats-band">
+        <div class="wrap">
+          <div class="stats-strip" id="stats-strip">
+            <div class="stat"><strong>1992</strong><span>The year Bobas began</span></div>
+            <div class="stat">
+              <strong><span data-count="34">34</span></strong
+              ><span>Years of educating</span>
+            </div>
+            <div class="stat">
+              <strong><span data-count="3">3</span></strong
+              ><span>Levels: nursery, primary and high school</span>
+            </div>
+            <div class="stat">
+              <strong class="stat-home">Ikere-Ekiti</strong><span>Our home in Nigeria</span>
+            </div>
+          </div>
+          <p class="gallery-link">
+            <a href="gallery.html" data-nav="gallery"
+              >View the full gallery <span aria-hidden="true">→</span></a
+            >
+          </p>
+        </div>
+      </section>
+
+      <section class="block watermarked">
+        <div class="wrap">
+          <div class="tabs">
+            <button type="button" class="tab-btn on" data-tab="history">Our History</button>
+            <button type="button" class="tab-btn" data-tab="mission">Mission &amp; Vision</button>
+            <button type="button" class="tab-btn" data-tab="prayer">Prayer &amp; Anthem</button>
+            <button type="button" class="tab-btn" data-tab="management">Management</button>
+            <button type="button" class="tab-btn" data-tab="achievements">Achievements</button>
+          </div>
+
+          <div class="tab-panel on" id="tab-history">
+            <h3>History of Bobas International Group of Schools, Ikere-Ekiti</h3>
+            <!-- EDIT HERE: FOUNDING YEAR 1992
+                 Bobas was established in 1992. -->
+            <p>
+              Established in <strong>1992</strong>, Bobas Group of Schools is an offshoot of
+              BOBAS Nursery/Primary School. It has always been the wish of the proprietors to
+              establish a school, built on the Rock of Jesus Christ, where first-class education
+              will be imparted to students.
+            </p>
+            <p>
+              Like the Nursery/Primary School, Bobas High School provides sound education of
+              international standard for children. The programmes are based on tested research
+              findings and experience concerning the educational needs of children.
+            </p>
+            <p>
+              The proprietors of BOBAS Nursery/Primary School and Bobas High School are
+              <strong>Professor M.O. Olofinboba</strong>, B.Sc. (London), Ph.D. (Ibadan), and
+              <strong>Chief (Mrs.) Jolaade Olofinboba</strong>, J.P., B.Sc. (Ibadan), M.Sc.
+              (McGill).
+            </p>
+            <p>
+              Management provides a stimulating, learning-conducive environment and employs
+              well-qualified, dedicated teachers. We continually evaluate and improve our
+              programmes, because only the best is good enough for our students.
+            </p>
+
+            <figure style="margin-top: 36px; border-radius: 18px; overflow: hidden">
+              <img
+                src="pictures/bbs10.jpg"
+                alt="The Bobas school grounds in Ikere-Ekiti"
+                style="width: 100%; height: 360px; object-fit: cover"
+              />
+            </figure>
+          </div>
+
+          <div class="tab-panel" id="tab-mission">
+            <h3>Our Mission</h3>
+            <p>
+              To provide a high standard of international education in a safe, learning-focused
+              environment that develops each student's talents, academic excellence, self-reliance,
+              and Christian values. That means sound education of international standard, academic
+              and moral excellence, exposing students to the right atmosphere for learning and
+              developing the attributes of godliness, self-reliance, and social values.
+            </p>
+            <h3 style="margin-top: 36px">Our Vision</h3>
+            <p>
+              To establish a school built on the rock of Jesus Christ, where first-class, all-round
+              education will be imparted to students.
+            </p>
+            <p style="font-weight: 800; color: var(--navy); font-size: 1.2rem">
+              Rooted in faith, growing in wisdom, led with love.
+            </p>
+          </div>
+
+          <div class="tab-panel" id="tab-prayer">
+            <h3>School Prayer</h3>
+            <p class="prayer-lines">
+              Our Father in heaven, we thank you<br />
+              For providing all our needs.<br />
+              For your love and goodness to us.<br />
+              May we seek to love you more.<br />
+              Bless us and our parents, teachers,<br />
+              And bless our country, Nigeria.
+            </p>
+            <h3 style="margin-top: 40px">School Anthem</h3>
+            <p class="prayer-lines">
+              Thank you Lord for BOBAS School<br />
+              May we who pass through this school<br />
+              Bring light and joy to mankind<br />
+              And all glory to your name. Amen.
+            </p>
+          </div>
+
+          <div class="tab-panel" id="tab-management">
+            <h3>Meet Our Management Team</h3>
+            <p>
+              Dedicated professionals working together to support academic excellence,
+              administration, and the growth of our students.
+            </p>
+
+            <div class="card-grid" style="margin-top: 36px">
+              <article class="info-card">
+                <p class="eyebrow" style="margin-bottom: 8px">Assistant Director</p>
+                <h3>Mr. Stephen Kunle Olorunfemi</h3>
+                <p>
+                  HND Accounting (2007), AIFC (2010). A seasoned administrator with over 15 years of
+                  experience across public and private sectors, including financial banking,
+                  management consultation, team building, and strategic implementation. He has
+                  worked with Union Assurance Company Ltd and microfinance organizations, and is a
+                  member of the Associate Institute of Finance and Control of Nigeria.
+                </p>
+              </article>
+              <article class="info-card">
+                <p class="eyebrow" style="margin-bottom: 8px">Principal</p>
+                <h3>Mr. Emmanuel Tunde Olorunfemi</h3>
+                <p>
+                  Diploma in Computer Studies (2006), B.Ed (1990), PGD (2005). An efficient,
+                  effective, and versatile teacher with many years of experience. He is an erudite
+                  scholar, community leader, and astute administrator who has served in local
+                  government administration and lectured at the Institute of Journalism.
+                </p>
+              </article>
+              <article class="info-card">
+                <p class="eyebrow" style="margin-bottom: 8px">Non-Teaching Staff Representative</p>
+                <h3>Mrs. Caroline Jegede</h3>
+                <p>
+                  Mrs. Caroline Jegede represents the non-teaching staff on the management board and
+                  is one of the oldest hands in the school. She is a professional with many years of
+                  experience as a Computer Instructor and Typist.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-achievements">
+            <h3>Our Achievements So Far</h3>
+            <p>
+              A record of academic excellence, student achievement, and recognition earned by the
+              Bobas school community.
+            </p>
+
+            <div class="achievement-list">
+              <div class="achievement">
+                <span class="year">2019</span>
+                <div>
+                  <h3>Inter-School Debate, Best School</h3>
+                  <p>
+                    Best school in the inter-school debate organized by the Supreme Council of Ikere
+                    Youth.
+                  </p>
+                </div>
+              </div>
+              <div class="achievement">
+                <span class="year">2019</span>
+                <div>
+                  <h3>NIGAWD Debate Recognition</h3>
+                  <p>
+                    Best performed school in the inter-school debate organized by the New Generation
+                    Girls and Women Development Initiative (NIGAWD), Ekiti State.
+                  </p>
+                </div>
+              </div>
+              <div class="achievement">
+                <span class="year">2017</span>
+                <div>
+                  <h3>NECO Excellence</h3>
+                  <p>
+                    Best performed in NECO (SSCE), Ekiti South Senatorial District, and overall
+                    third best in NECO (SSCE), Ekiti State, Nigeria.
+                  </p>
+                </div>
+              </div>
+              <div class="achievement">
+                <span class="year">2012</span>
+                <div>
+                  <h3>Olympiads Merit Award in Mathematics</h3>
+                  <p>Recipient of an Olympiads Merit Award in Mathematics.</p>
+                </div>
+              </div>
+              <div class="achievement">
+                <span class="year">2008</span>
+                <div>
+                  <h3>Olympiads Merit Award in Chemistry</h3>
+                  <p>Recipient of an Olympiads Merit Award in Chemistry.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============================================================
+     FOOTER (same on every page)
+     Explore links, contact details, WhatsApp and
+     Facebook / Instagram links, copyright line.
+     ============================================================ -->
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <img class="crest" src="pictures/logo.png" alt="Bobas crest" />
+            <h4>Bobas International Group of Schools</h4>
+            <p>
+              Rooted in faith, growing in wisdom, led with love.<br />
+              Ikere-Ekiti, Ekiti State, Nigeria · Est. 1992
+            </p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <a href="about.html" data-nav="about">About Us</a>
+            <a href="academics.html" data-nav="academics">Academics</a>
+            <a href="portals.html" data-nav="portals">Portals</a>
+            <a href="admissions.html" data-nav="admissions">Admissions</a>
+            <a href="give.html" data-nav="give">Give</a>
+          </div>
+          <div>
+            <h4>Contact</h4>
+            <p>
+              Bobas High School, Prof. Olofinboba Road,<br />
+              P.O. Box 110, Ikere-Ekiti, Nigeria
+            </p>
+            <a href="mailto:info@bobasinternational.edu">info@bobasinternational.edu</a>
+            <!-- EDIT HERE: SOCIAL LINKS (WhatsApp, Facebook, Instagram).
+             WhatsApp: the old number no longer exists, so the green
+             WhatsApp button below is a placeholder for now. When the
+             school supplies a current number, replace its href="#"
+             with the WhatsApp link, which is https://wa[dot]me/
+             followed by the number in international format with no
+             plus sign or spaces (use a real dot, not [dot]). Then
+             delete data-social-placeholder="WhatsApp" from that link.
+             Facebook: connected to https://www.facebook.com/BobasSchool/
+             To change it later, replace that address in the Facebook
+             link below. It opens in a new tab.
+             Instagram: connected to https://www.instagram.com/bobas.schools/
+             To change it later, replace that address in the Instagram
+             link below. It opens in a new tab. -->
+            <div class="footer-social">
+              <a
+                class="whatsapp-small"
+                href="#"
+                data-social-placeholder="WhatsApp"
+                aria-label="Bobas Schools on WhatsApp. Link to be added."
+                target="_blank"
+                rel="noopener"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.3-1.1A8.5 8.5 0 1 0 12 3.5Z" />
+                  <path
+                    d="M9 8.2c.2-.5.5-.5.8-.5h.4c.2 0 .5 0 .7.6l.7 1.7c.1.3 0 .5-.2.8l-.5.6c.6 1.2 1.5 2.1 2.7 2.7l.6-.5c.3-.2.5-.3.8-.2l1.7.7c.6.2.6.5.6.7v.4c0 .3-.2.7-.6.9-.6.3-1.4.4-2.7-.1-2.8-1-5.7-3.9-6.6-6.7-.4-1.2-.2-1.9.1-2.4Z"
+                    fill="currentColor"
+                    stroke="none"
+                  />
+                </svg>
+                WhatsApp
+              </a>
+              <a
+                class="social-icon"
+                href="https://www.facebook.com/BobasSchool/"
+                target="_blank"
+                rel="noopener"
+                aria-label="Bobas Schools on Facebook"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5Z"
+                  />
+                </svg>
+              </a>
+              <a
+                class="social-icon"
+                href="https://www.instagram.com/bobas.schools/"
+                target="_blank"
+                rel="noopener"
+                aria-label="Bobas Schools on Instagram"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  aria-hidden="true"
+                >
+                  <rect x="4" y="4" width="16" height="16" rx="5" />
+                  <circle cx="12" cy="12" r="3.6" />
+                  <circle cx="17.1" cy="6.9" r=".7" fill="currentColor" stroke="none" />
+                </svg>
+              </a>
+            </div>
+            <p class="social-note" data-social-note hidden role="status"></p>
+          </div>
+        </div>
+        <!-- EDIT HERE: web developer credit. About page only, so it does
+             not distract from the message on other pages. Change the name
+             or email here if needed. -->
+        <p class="footer-credit">
+          Website designed and built by Olutomilola Bobas, grandson of our founders. For
+          questions or issues with this website, contact <a href="mailto:tomibobas@gmail.com">tomibobas@gmail.com</a>
+        </p>
+        <div class="footer-bottom">
+          <span
+            >© 2026 Bobas International Group of Schools, Ikere-Ekiti, Nigeria. All Rights
+            Reserved.</span
+          >
+          <span>Est. 1992</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- All behaviour lives in js/main.js -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
